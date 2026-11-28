@@ -2,12 +2,13 @@
 
 High-agency agent skills for turning rough intent into executable specs and shipped work.
 
-This repository contains two companion skills:
+This repository contains three companion skills:
 
 - `$spec`: deep executable spec builder.
 - `$ship`: extreme implementation mode.
+- `$craft`: product judgment and thoughtful engineering.
 
-Use `$spec` when the work is fuzzy and needs to become a concrete build contract. Use `$ship` when the work is ready to execute and should be driven through implementation, verification, polish, and handoff.
+Use `$spec` when the work is fuzzy and needs to become a concrete build contract. Use `$ship` when the work is ready to execute and should be driven through implementation, verification, polish, and handoff. Use `$craft` when product or engineering judgment matters, on its own or alongside either workflow.
 
 ## Skills
 
@@ -15,6 +16,7 @@ Use `$spec` when the work is fuzzy and needs to become a concrete build contract
 | --- | --- | --- |
 | [`spec`](skills/spec/SKILL.md) | Convert rough ideas into implementation-ready specs with task trees, acceptance criteria, and verification plans. | You need a PRD, design doc, technical plan, task breakdown, requirements, or `$ship` handoff. |
 | [`ship`](skills/ship/SKILL.md) | Execute end-to-end with high agency: inspect, implement, work through blockers, verify, polish, and report. | You want an AI agent to build, debug, research, verify, and keep moving until the requested outcome is handled. |
+| [`craft`](skills/craft/SKILL.md) | Carry the user’s intent through design and engineering decisions. | You need to balance interaction quality, clear ownership, and the cost of complexity. |
 
 ## Install
 
@@ -59,6 +61,7 @@ For Codex-compatible agents, copy each skill folder into your skills directory:
 ```text
 skills/spec -> ~/.codex/skills/spec
 skills/ship -> ~/.codex/skills/ship
+skills/craft -> ~/.codex/skills/craft
 ```
 
 Each skill folder must keep this shape:
@@ -89,7 +92,7 @@ Use $ship to implement this end-to-end, work through blockers, verify it, and re
 Recommended workflow:
 
 1. Run `$spec` for new, ambiguous, high-stakes, or multi-step work.
-2. Review the generated task tree and acceptance criteria.
+2. Review the generated task tree and acceptance criteria. Use `$craft` where design or engineering tradeoffs need closer judgment.
 3. Run `$ship` to execute the plan.
 4. Require final reporting with exact files, commands, verification status, and remaining risk.
 
@@ -105,7 +108,7 @@ These skills are built around a simple operating model:
 - verify honestly,
 - report with receipts.
 
-`$spec` optimizes for clarity. `$ship` optimizes for execution.
+`$spec` optimizes for clarity. `$ship` optimizes for execution. `$craft` guides the decisions that shape the result.
 
 ## Repository Layout
 
@@ -116,6 +119,9 @@ These skills are built around a simple operating model:
 |   |   +-- SKILL.md
 |   |   +-- agents/openai.yaml
 |   +-- ship/
+|   |   +-- SKILL.md
+|   |   +-- agents/openai.yaml
+|   +-- craft/
 |       +-- SKILL.md
 |       +-- agents/openai.yaml
 +-- scripts/
@@ -143,6 +149,7 @@ If you have the Codex skill creator validator available, also run:
 ```powershell
 python "$env:CODEX_HOME\skills\.system\skill-creator\scripts\quick_validate.py" ".\skills\spec"
 python "$env:CODEX_HOME\skills\.system\skill-creator\scripts\quick_validate.py" ".\skills\ship"
+python "$env:CODEX_HOME\skills\.system\skill-creator\scripts\quick_validate.py" ".\skills\craft"
 ```
 
 ## License

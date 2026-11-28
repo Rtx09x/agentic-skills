@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added `$craft` for product judgment and thoughtful engineering.
+- Included Craft in both installers, layout validation, and the usage guide.
+
 ## v0.1.0 - 2026-05-26
 
 Initial public release.

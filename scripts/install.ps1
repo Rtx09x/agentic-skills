@@ -21,7 +21,7 @@ if (-not $Destination) {
 
 New-Item -ItemType Directory -Force -Path $Destination | Out-Null
 
-foreach ($skill in @("spec", "ship")) {
+foreach ($skill in @("spec", "ship", "craft")) {
     $skillSource = Join-Path $source $skill
     $skillDest = Join-Path $Destination $skill
 

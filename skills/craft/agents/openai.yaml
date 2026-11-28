@@ -1,0 +1,4 @@
+interface:
+  display_name: "Craft"
+  short_description: "Product judgment and thoughtful engineering"
+  default_prompt: "Use $craft to understand the intended outcome and make the product and engineering decisions that best serve it."

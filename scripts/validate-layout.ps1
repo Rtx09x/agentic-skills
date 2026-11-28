@@ -2,7 +2,7 @@ $ErrorActionPreference = "Stop"
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $skillsRoot = Join-Path $repoRoot "skills"
-$requiredSkills = @("spec", "ship")
+$requiredSkills = @("spec", "ship", "craft")
 
 foreach ($skill in $requiredSkills) {
     $skillDir = Join-Path $skillsRoot $skill
