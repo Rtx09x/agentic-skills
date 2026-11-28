@@ -14,7 +14,7 @@ fi
 
 mkdir -p "$destination"
 
-for skill in spec ship; do
+for skill in spec ship craft; do
   skill_source="$source_dir/$skill"
   skill_dest="$destination/$skill"
 

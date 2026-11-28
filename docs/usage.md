@@ -53,6 +53,14 @@ Expected behavior:
 - verify in layers,
 - produce a concise final report.
 
+## `$craft`
+
+Use `$craft` when a choice calls for product or engineering judgment, during discussion or alongside `$spec` and `$ship`.
+
+```text
+Use $craft to review this interaction and recommend where to simplify, what to refine, and what to verify.
+```
+
 ## Combining Them
 
 For large work:
